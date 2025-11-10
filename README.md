@@ -43,6 +43,6 @@ The main functionality is implemented across three key files:
 
 ## License
 
-The original lab assignment description and materials are provided by the Universitat Politècnica de Catalunya (UPC) and are licensed under the **Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported License**.
+The code implemented in this repository is licensed under the **MIT License**. See the [LICENSE](https://github.com/joanAcero/unconstrained-optimization-neural-networks/blob/main/LICENSE) file for details.
 
-The code implementation in this repository is for educational and illustrative purposes.
+The original lab assignment description and materials are provided by the Universitat Politècnica de Catalunya (UPC) and are licensed under the **Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported License**.
