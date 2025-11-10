@@ -7,6 +7,7 @@ The project is based on an assignment for the "Optimization Techniques for Data 
 ---
 
 📘 **[Read the Description of the problem and the theoretical derivations](https://github.com/joanAcero/unconstrained-optimization-neural-networks/blob/main/Statement.pdf)** Includes a detailed description of the single-layer neural network, mathematical derivations for each algorithm, and additional project details.
+
 📘 **[Read the Full Report](https://github.com/joanAcero/unconstrained-optimization-neural-networks/blob/main/Report.pdf)** Includes a detailed analysis of algorithm convergence, speed, and accuracy based on the experiments.
 
 ---
